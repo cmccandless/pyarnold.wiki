@@ -15,6 +15,15 @@ IT'S SHOWTIME
 YOU HAVE BEEN TERMINATED
 ```
 
+## Comments
+Comments are preceded by `#`
+```
+# Main function
+IT'S SHOWTIME
+[statements]
+YOU HAVE BEEN TERMINATED
+```
+
 ## Statements
 
 ### Printing
